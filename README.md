@@ -58,7 +58,7 @@
 </div>
 
 <div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=mauryasameer016-oss&bg_color=1a1b27&color=a78bfa&line=7c3aed&point=ffffff&area=true&hide_border=true" alt="Contribution activity graph" />
+  <img width="95%" src="https://ghchart.rshah.org/7c3aed/mauryasameer016-oss" alt="GitHub contribution activity calendar" />
 </div>
 
 ## 🤝 Let's Connect
