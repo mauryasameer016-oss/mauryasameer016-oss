@@ -1,10 +1,10 @@
 <!-- Animated developer profile README -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:7c3aed&height=190&section=header&text=Sameer&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20Building%20ideas%20into%20projects&descAlignY=60&descSize=16" alt="Sameer profile banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:7c3aed&height=190&section=header&text=SAMEER MAURYA&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20Building%20ideas%20into%20projects&descAlignY=60&descSize=16" alt="SAMEER MAURYA profile banner" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Sameer+%F0%9F%91%8B;Frontend+%26+Software+Development;Learning+%E2%80%A2+Building+%E2%80%A2+Improving;Turning+ideas+into+useful+projects" alt="Typing introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+SAMEER MAURYA+%F0%9F%91%8B;Frontend+%26+Software+Development;Learning+%E2%80%A2+Building+%E2%80%A2+Improving;Turning+ideas+into+useful+projects" alt="Typing introduction" />
 </a>
 
 <p>
@@ -18,7 +18,7 @@
 
 ## ✨ About Me
 
-- 👨‍💻 I'm Sameer, a developer building practical projects and strengthening my skills.
+- 👨‍💻 I'm SAMEER MAURYA, a developer building practical projects and strengthening my skills.
 - 🌱 Exploring frontend development, programming fundamentals, and full-stack technologies.
 - 🧩 I enjoy turning ideas into clean, useful applications.
 - 🎯 **Current goal:** Build a strong developer portfolio and keep learning by creating.
