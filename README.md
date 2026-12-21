@@ -1,22 +1,24 @@
 <div align="center">
 
-# SAMEER MAURYA
+<img src="./assets/profile-hero.svg" width="100%" alt="Sameer Maurya — developer profile banner" />
+
+<br/>
 
 **Developer · Web & Software Development**
 
 Building projects, learning new technologies, and getting better with every commit.
 
-[GitHub](https://github.com/mauryasameer016-oss) · [Projects](#projects) · [Tech Stack](#tech-stack)
+[GitHub](https://github.com/mauryasameer016-oss) &nbsp;·&nbsp; [Projects](#projects) &nbsp;·&nbsp; [Tech Stack](#tech-stack)
 
 </div>
 
 ---
 
-## A little about me
+## About
 
 I'm a developer who enjoys turning ideas into working projects. I like learning by building, experimenting with code, and improving the details along the way.
 
-- Currently exploring web development and software development.
+- Exploring web development and software development.
 - Interested in creating clean, useful applications.
 - Focused on learning consistently and building a solid portfolio.
 
@@ -24,23 +26,40 @@ I'm a developer who enjoys turning ideas into working projects. I like learning 
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,python,js,html,css,react,json&theme=light" alt="Java, Python, JavaScript, HTML, CSS, React and JSON" />
+<img src="https://skillicons.dev/icons?i=java,python,js,html,css,react&theme=dark" alt="Java, Python, JavaScript, HTML, CSS and React" />
+
+<br/>
+
+<sub>Also working with JSON</sub>
 
 </div>
 
 ## Projects
 
-| Project | What I'm working on |
-| --- | --- |
-| [Web Dev Lab](https://github.com/mauryasameer016-oss/Web_Dev_Lab) | Web development practice and experiments |
-| [Java Codes](https://github.com/mauryasameer016-oss/java-codes-) | Java exercises and programming practice |
-| [Portfolio](https://github.com/mauryasameer016-oss/Portfolio) | My developer portfolio |
+<table>
+  <tr>
+    <td width="50%">
+      <strong><a href="https://github.com/mauryasameer016-oss/Web_Dev_Lab">Web Dev Lab</a></strong><br/>
+      <sub>Web development practice and experiments</sub>
+    </td>
+    <td width="50%">
+      <strong><a href="https://github.com/mauryasameer016-oss/java-codes-">Java Codes</a></strong><br/>
+      <sub>Java exercises and programming practice</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <strong><a href="https://github.com/mauryasameer016-oss/Portfolio">Portfolio</a></strong><br/>
+      <sub>My developer portfolio</sub>
+    </td>
+  </tr>
+</table>
 
-## On GitHub
+## GitHub activity
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/7c3aed/mauryasameer016-oss" alt="GitHub contribution calendar" width="90%" />
+<img src="https://ghchart.rshah.org/7c3aed/mauryasameer016-oss" alt="GitHub contribution calendar" width="95%" />
 
 </div>
 
