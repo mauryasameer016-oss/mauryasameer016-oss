@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-hero.svg" width="100%" alt="Sameer Maurya — developer profile banner" />
+<img src="./assets/headphones-banner.svg" width="100%" alt="Sameer Maurya — developer profile banner" />
 
 <br/>
 
