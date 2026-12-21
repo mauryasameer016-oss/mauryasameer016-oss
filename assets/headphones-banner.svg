@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">Sameer Maurya — Developer</title>
+<desc id="desc">Minimal monochrome developer banner with a three-dimensional pair of over-ear headphones.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#08090b"/><stop offset=".55" stop-color="#17191d"/><stop offset="1" stop-color="#292c31"/></linearGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5f5f5"/><stop offset=".32" stop-color="#85898f"/><stop offset=".7" stop-color="#34383e"/><stop offset="1" stop-color="#c8cbd0"/></linearGradient>
+  <linearGradient id="cup" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#555a61"/><stop offset=".45" stop-color="#171a1f"/><stop offset="1" stop-color="#050607"/></linearGradient>
+  <linearGradient id="cushion" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#777d85"/><stop offset=".45" stop-color="#24282e"/><stop offset="1" stop-color="#08090b"/></linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#c5c9ce" stroke-opacity=".065"/></pattern>
+  <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="13"/></filter>
+</defs>
+<rect width="1200" height="340" rx="22" fill="url(#bg)"/>
+<rect width="1200" height="340" rx="22" fill="url(#grid)"/>
+<circle cx="930" cy="165" r="150" fill="#cbd0d6" opacity=".07" filter="url(#shadow)"/>
+<ellipse cx="925" cy="292" rx="190" ry="18" fill="#000" opacity=".6" filter="url(#shadow)"/>
+<!-- Headband: layered metal arch -->
+<path d="M790 205 C770 82 830 30 930 30 C1030 30 1090 82 1070 205" fill="none" stroke="#08090b" stroke-width="34" stroke-linecap="round"/>
+<path d="M790 198 C772 87 834 42 930 42 C1026 42 1088 87 1070 198" fill="none" stroke="url(#metal)" stroke-width="25" stroke-linecap="round"/>
+<path d="M800 190 C790 105 842 58 930 58 C1018 58 1070 105 1060 190" fill="none" stroke="#e6e8eb" stroke-opacity=".55" stroke-width="3" stroke-linecap="round"/>
+<path d="M805 197 C805 122 850 82 930 82 C1010 82 1055 122 1055 197" fill="none" stroke="#111317" stroke-width="12" stroke-linecap="round"/>
+<!-- Left ear cup -->
+<g transform="translate(790 184) rotate(-12)">
+  <rect x="-42" y="-12" width="34" height="48" rx="13" fill="url(#metal)"/>
+  <rect x="-57" y="0" width="116" height="145" rx="42" fill="#050607" stroke="#777d85" stroke-width="3"/>
+  <rect x="-48" y="8" width="98" height="129" rx="36" fill="url(#cushion)" stroke="#aeb3ba" stroke-opacity=".55" stroke-width="2"/>
+  <rect x="-34" y="22" width="70" height="101" rx="28" fill="#090b0e" stroke="#4e535a" stroke-width="2"/>
+  <path d="M-42 19 Q-54 70 -40 120" fill="none" stroke="#d9dde2" stroke-opacity=".28" stroke-width="3"/>
+</g>
+<!-- Right ear cup, slightly forward -->
+<g transform="translate(1064 178) rotate(12)">
+  <rect x="-4" y="-12" width="35" height="50" rx="13" fill="url(#metal)"/>
+  <rect x="-57" y="0" width="122" height="151" rx="43" fill="#050607" stroke="#c4c8ce" stroke-width="3"/>
+  <rect x="-48" y="8" width="104" height="135" rx="37" fill="url(#cup)" stroke="#8c929a" stroke-width="2"/>
+  <rect x="-34" y="22" width="76" height="106" rx="29" fill="#111419" stroke="#626871" stroke-width="2"/>
+  <path d="M-38 18 Q-52 73 -36 127" fill="none" stroke="#fff" stroke-opacity=".32" stroke-width="3"/>
+  <path d="M-20 18 Q5 5 31 22" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="2"/>
+</g>
+<!-- Small restrained highlights -->
+<path d="M740 245 C830 306 1020 316 1124 244" fill="none" stroke="#cbd0d6" stroke-opacity=".22" stroke-width="1.5"/>
+<circle cx="735" cy="245" r="4" fill="#dfe2e6" opacity=".6"/>
+<circle cx="1128" cy="241" r="4" fill="#dfe2e6" opacity=".6"/>
+<g font-family="Arial, Helvetica, sans-serif">
+  <text x="82" y="116" fill="#b7bbc1" font-size="17" letter-spacing="5">DEVELOPER PORTFOLIO</text>
+  <text x="78" y="184" fill="#f4f5f6" font-size="58" font-weight="700" letter-spacing="1">SAMEER MAURYA</text>
+  <text x="82" y="226" fill="#c0c4ca" font-size="22">Building ideas into real projects.</text>
+  <path d="M82 260H335" stroke="#aeb3ba" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="349" cy="260" r="4" fill="#f4f5f6"/>
+</g>
+</svg>
