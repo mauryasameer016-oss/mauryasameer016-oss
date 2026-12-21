@@ -55,6 +55,22 @@ I'm a developer who enjoys turning ideas into working projects. I like learning 
   </tr>
 </table>
 
+## Problem solving
+
+<div align="center">
+
+<a href="https://leetcode.com/u/Sameer__maurya/">
+  <img src="https://img.shields.io/badge/LeetCode-Sameer__maurya-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode profile" />
+</a>
+
+<br/><br/>
+
+<a href="https://leetcode.com/u/Sameer__maurya/">
+  <img src="https://leetcard.jacoblin.cool/Sameer__maurya?theme=dark&font=Baloo+Bhai&ext=heatmap" alt="LeetCode stats for Sameer Maurya" />
+</a>
+
+</div>
+
 ## GitHub activity
 
 <div align="center">
