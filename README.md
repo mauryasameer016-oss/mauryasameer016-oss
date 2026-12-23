@@ -54,7 +54,7 @@ I'm a developer who enjoys turning ideas into working projects. I like learning 
     </td>
     <td colspan="1">
       <strong><a href="https://github.com/mauryasameer016-oss/Type-speed-test.git">Type-speed-test</a></strong><br/>
-      <sub>My developer portfolio</sub>
+      <sub>Typing speed test project</sub>
     </td>
   </tr>
 </table>
