@@ -48,11 +48,11 @@ I'm a developer who enjoys turning ideas into working projects. I like learning 
     </td>
   </tr>
   <tr>
-    <td colspan="2">
+    <td colspan="1">
       <strong><a href="https://github.com/mauryasameer016-oss/Portfolio">Portfolio</a></strong><br/>
       <sub>My developer portfolio</sub>
     </td>
-    <td colspan="2">
+    <td colspan="1">
       <strong><a href="https://github.com/mauryasameer016-oss/Type-speed-test.git">Type-speed-test</a></strong><br/>
       <sub>My developer portfolio</sub>
     </td>
