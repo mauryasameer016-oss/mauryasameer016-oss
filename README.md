@@ -52,6 +52,10 @@ I'm a developer who enjoys turning ideas into working projects. I like learning 
       <strong><a href="https://github.com/mauryasameer016-oss/Portfolio">Portfolio</a></strong><br/>
       <sub>My developer portfolio</sub>
     </td>
+    <td colspan="2">
+      <strong><a href="https://github.com/mauryasameer016-oss/Type-speed-test.git">Type-speed-test</a></strong><br/>
+      <sub>My developer portfolio</sub>
+    </td>
   </tr>
 </table>
 
